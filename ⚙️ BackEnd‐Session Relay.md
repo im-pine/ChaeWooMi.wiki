@@ -4,14 +4,15 @@
 
 | 역할 | 기본 세션 이름 | 채우미가 보내는 요청 |
 | --- | --- | --- |
-| JOB-ANALYSIS | `job-analysis` | 공고 분석, 지원 기록 |
-| RESUME | `resume` | 이력서 초안 · 수정 · 승인 후 PDF |
-| APPLICATION | `application` | 자기소개서 초안(문항 · 글자수) · 수정 · 승인 후 PDF |
+| JOB-ANALYSIS | `Brain_of_Pine/JobAnalysis` | 공고 분석, 지원 기록 |
+| RESUME | `Brain_of_Pine/Resume` | 이력서 초안 · 수정 · 승인 후 PDF |
+| APPLICATION | `Brain_of_Pine/Application` | 자기소개서 초안(문항 · 글자수) · 수정 · 승인 후 PDF |
 | CAREER-DB | — | 연결하지 않음 (반영 요청은 사용자가 복사해 전달) |
 
-- 사용자는 `claude --name resume` 또는 `/rename resume`으로 세션 이름만 붙입니다. 설정에서 역할마다 다른 이름을 지정할 수 있습니다
+- 사용자는 `claude --name Brain_of_Pine/Resume` 또는 `/rename Brain_of_Pine/Resume`으로 세션 이름만 붙입니다. 기본 이름은 `<볼트 이름>/<역할>`이고, 설정에서 역할마다 다른 이름을 지정할 수 있습니다
 - 채우미는 세션을 대신 열거나 닫지 않습니다. 목록에 이름이 없으면 **요청을 보내지 않고** `claude --name <이름>` 안내를 보입니다
-- 이름은 정확히 같아야 연결로 칩니다 (`resume-old` ≠ `resume`)
+- 이름은 정확히 같아야 연결로 칩니다 (`resume-old` ≠ `resume`). 목록 이름 끝에 ` [9d13a3]` 같은 짧은 식별자가 붙어 오면 식별자를 뗀 이름으로 비교하고, 보낼 때는 목록 그대로의 주소를 씁니다 (실측: 붙을 때와 안 붙을 때가 있음)
+- 요청 · 회신 형식과 판정은 [Session Requests](%E2%9A%99%EF%B8%8F-BackEnd%E2%80%90Session-Requests)
 
 ## 중계 세션 실행
 

@@ -9,7 +9,8 @@ Chrome 확장은 **지원 사이트 설정 파일**에 적힌 공고 페이지�
 | `company` | `jsonLd`(JobPosting `hiringOrganization`) → `meta`(예: `og:title`의 `[회사]`) → `selectors` 순 |
 | `postingText` | 공고 원문 위치 (`frames`는 같은 사이트 iframe) |
 | `applyButtons` | 지원 버튼 (선택자 · 글자) |
-| `completePatterns` | 지원 완료 화면 (3단계) |
+| `completePatterns` | 지원 완료 화면 주소 (`경로 + 쿼리` 정규식, 지금은 비어 있음) |
+| `completeTexts` | 지원 완료 화면 문구. 보이는 글자(`script` · `style` 제외, 공백 무시)에 있으면 완료 → 가장 최근 공고의 회사로 `applyComplete` (기본값은 추정 문구) |
 
 - 원본은 앱 소유 `~/Library/Application Support/ChaeWooMi/sites.json` (없으면 `protocol/sites.default.json`으로 생성). 확장이 연결하면 앱이 `siteConfig` 메시지로 보내고, 확장은 검사를 통과한 설정만 저장합니다
 - 기본값(사람인 · 잡코리아 · 원티드)은 2026-10-17 공개 공고 페이지 구조를 조사해 정했습니다
